@@ -170,4 +170,57 @@ For more see here: https://www.geeksforgeeks.org/python-dictionary/
 
 ## RegEx in Python
 
+Regular expressions, often referred to as "regex" or "regexp," are a tool for pattern matching and text manipulation in Python. Python provides a built-in module called re for working with regular expressions.
 
+### Import the re module
+
+```python
+import re
+```
+
+### Creating a Regular Expression Pattern
+
+To use regex, you need to create a pattern that describes the text you want to match. Regular expression patterns are typically written as strings and can include a variety of special characters and metacharacters that have special meanings.
+
+. (dot): Matches any character except a newline.
+*: Matches zero or more occurrences of the preceding character or group.
++: Matches one or more occurrences of the preceding character or group.
+?: Matches zero or one occurrence of the preceding character or group.
+[]: Defines a character class, allowing you to specify a set of characters to match.
+|: Acts as a logical OR operator.
+(): Groups characters or subpatterns together.
+^: Matches the start of a string.
+$: Matches the end of a string.
+\: Escapes a metacharacter to match it literally.
+
+### Using Regular Expressions
+
+Once you have a pattern, you can use various functions from the re module to work with it.
+
+re.search(pattern, string): Searches for the first occurrence of the pattern in the given string and returns a match object if found.
+re.match(pattern, string): Matches the pattern only at the beginning of the string.
+re.findall(pattern, string): Returns a list of all non-overlapping matches in the string.
+re.finditer(pattern, string): Returns an iterator of match objects for all matches in the string.
+re.sub(pattern, replacement, string): Replaces all occurrences of the pattern with the specified replacement text.
+re.compile(pattern): Compiles a regular expression pattern into a regex object for better performance if you plan to use the same pattern multiple times.
+
+Here's an example of using regex in Python to find and replace email addresses in a text
+
+```python
+
+import re
+
+text = "Contact us at support@example.com or sales@example.net for assistance."
+
+# Define a pattern to match email addresses
+pattern = r'\b[\w\.-]+@[\w\.-]+\.\w+\b'
+
+# Find all email addresses in the text
+matches = re.findall(pattern, text)
+
+# Print the matched email addresses
+for match in matches:
+    print(match)
+```
+
+For more see here: https://docs.python.org/3/library/re.html
