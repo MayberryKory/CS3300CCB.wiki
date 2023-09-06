@@ -91,9 +91,12 @@ In Python, a dictionary is a built-in data type that is used to store collection
 
 Here are some key characteristics and concepts related to dictionaries in Python:
 
-Key-Value Pairs: Each entry in a dictionary consists of a key and its corresponding value. The key is used to uniquely identify the associated value. Keys must be immutable (e.g., strings, numbers, or tuples), while values can be of any data type (including other dictionaries).
+### Key-Value Pairs
 
-Creating a Dictionary: You can create an empty dictionary using curly braces {} or by using the dict() constructor. Here's an example of both methods:
+Each entry in a dictionary consists of a key and its corresponding value. The key is used to uniquely identify the associated value. Keys must be immutable (e.g., strings, numbers, or tuples), while values can be of any data type (including other dictionaries).
+
+### Creating a Dictionary
+You can create an empty dictionary using curly braces {} or by using the dict() constructor. Here's an example of both methods:
 
 ```python
 # Using curly braces
@@ -152,7 +155,9 @@ for key, value in my_dict.items():
     print(key, value)
 ```
 
-Checking for Key Existence: You can use the in keyword to check if a key exists in a dictionary:
+### Checking for Key Existence
+
+You can use the in keyword to check if a key exists in a dictionary:
 
 ```python
 if 'name' in my_dict:
