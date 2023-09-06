@@ -207,10 +207,15 @@ To use regex, you need to create a pattern that describes the text you want to m
 Once you have a pattern, you can use various functions from the re module to work with it.
 
 re.search(pattern, string): Searches for the first occurrence of the pattern in the given string and returns a match object if found.
+
 re.match(pattern, string): Matches the pattern only at the beginning of the string.
+
 re.findall(pattern, string): Returns a list of all non-overlapping matches in the string.
+
 re.finditer(pattern, string): Returns an iterator of match objects for all matches in the string.
+
 re.sub(pattern, replacement, string): Replaces all occurrences of the pattern with the specified replacement text.
+
 re.compile(pattern): Compiles a regular expression pattern into a regex object for better performance if you plan to use the same pattern multiple times.
 
 Here's an example of using regex in Python to find and replace email addresses in a text
