@@ -1,12 +1,16 @@
 ## Virtual Environments
 
 Python virtual environments are self contained environments for a project. This is done for portability. 
+
 This command makes the environment, replace venv_name with the name of your environment
 ``` python3 -m venv venv_name``` 
+
 This command will activate the venv
 ```source venv_name/bin/activate```
+
 This command will install packages needed in the venv
 ```pip install package_name```
+
 This command will deactivate the environment
 ```deactivate```
 
