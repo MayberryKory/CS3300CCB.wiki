@@ -40,12 +40,14 @@ You can create multiple objects from the same class, each with its own set of at
 Example of creating objects from the Dog class:
 
 
-````dog1 = Dog("Buddy", "Golden Retriever")`
-`dog2 = Dog("Max", "German Shepherd")`
+```python
+dog1 = Dog("Buddy", "Golden Retriever")
+dog2 = Dog("Max", "German Shepherd")
 
-`print(dog1.name)  # Output: Buddy`
-`print(dog2.breed)  # Output: German Shepherd`
-`print(dog1.bark())  # Output: Buddy says Woof!````
+print(dog1.name)  # Output: Buddy
+print(dog2.breed)  # Output: German Shepherd
+print(dog1.bark())  # Output: Buddy says Woof!
+```
 
 In this example, dog1 and dog2 are two different objects of the Dog class.
 
