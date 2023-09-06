@@ -96,36 +96,37 @@ Key-Value Pairs: Each entry in a dictionary consists of a key and its correspond
 Creating a Dictionary: You can create an empty dictionary using curly braces {} or by using the dict() constructor. Here's an example of both methods:
 
 ```python
-
 # Using curly braces
 my_dict = {}
 ```
 
 Using the dict() constructor
+
 ```python
 another_dict = dict()
 ```
+
 Initializing with Key-Value Pairs: You can also create a dictionary with initial key-value pairs enclosed in curly braces:
 
 ```python
 my_dict = {'name': 'John', 'age': 30, 'city': 'New York'}
 ```
+
 Accessing Values: You can access the values in a dictionary using square brackets [] and the key:
 
 ```python
-
 name = my_dict['name']
 ```
+
 If the key doesn't exist in the dictionary, it will raise a KeyError. To avoid this, you can use the get() method:
 
 ```python
-
 name = my_dict.get('name', 'Default Name')
 ```
+
 Modifying and Adding Elements: You can change the value associated with a key or add new key-value pairs to a dictionary like this:
 
 ```python
-
 my_dict['age'] = 31  # Modifying an existing key
 my_dict['country'] = 'USA'  # Adding a new key
 ```
@@ -133,10 +134,10 @@ my_dict['country'] = 'USA'  # Adding a new key
 Removing Elements: You can remove a key-value pair from a dictionary using the del statement or the pop() method:
 
 ```python
-
 del my_dict['age']  # Removing a key-value pair by key
 country = my_dict.pop('country')  # Removing and getting the value by key 
 ```
+
 Iterating Through a Dictionary: You can loop through the keys, values, or key-value pairs in a dictionary using various methods like keys(), values(), and items():
 
 ```python
@@ -154,9 +155,9 @@ for key, value in my_dict.items():
 Checking for Key Existence: You can use the in keyword to check if a key exists in a dictionary:
 
 ```python
-
 if 'name' in my_dict:
     print('Name exists in the dictionary.')
 ```
+
 Dictionaries are widely used for tasks like storing configuration settings, counting occurrences of elements in a list, and building data structures like JSON objects due to their flexibility and efficiency in retrieving values by key.
 
