@@ -21,13 +21,13 @@ It defines the attributes (data) and methods (functions) that the objects of the
 Classes are defined using the class keyword followed by the class name, and they are typically named using CamelCase conventions.
 Example of a simple class definition:
 
-```class Dog:`
+`class Dog:`
     `def __init__(self, name, breed):`
         `self.name = name`
         `self.breed = breed`
 
     `def bark(self):`
-        `return f"{self.name} says Woof!" ```
+        `return f"{self.name} says Woof!" `
 
 In the above example, we defined a Dog class with attributes name and breed, as well as a method bark.
 
