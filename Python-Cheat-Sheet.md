@@ -22,7 +22,7 @@ This command will deactivate the environment
 
 In Python, classes and objects are fundamental concepts that are used to implement object-oriented programming (OOP). Object-oriented programming is a programming paradigm that organizes code into reusable and modular units called classes, which define the structure and behavior of objects. Objects are instances of classes, and they represent specific instances or entities in your program.
 
-Classes:
+### Classes:
 
 A class is a blueprint or template for creating objects.
 It defines the attributes (data) and methods (functions) that the objects of the class will have.
@@ -41,7 +41,7 @@ class Dog:
 
 In the above example, we defined a Dog class with attributes name and breed, as well as a method bark.
 
-Objects:
+### Objects:
 
 Objects are instances of classes. They are created from a class and inherit the attributes and methods defined in that class.
 You can create multiple objects from the same class, each with its own set of attribute values.
@@ -95,23 +95,27 @@ Key-Value Pairs: Each entry in a dictionary consists of a key and its correspond
 
 Creating a Dictionary: You can create an empty dictionary using curly braces {} or by using the dict() constructor. Here's an example of both methods:
 
-python
-Copy code
+```python
+
 # Using curly braces
 my_dict = {}
+```
 
-# Using the dict() constructor
+Using the dict() constructor
+```python
 another_dict = dict()
+```
 Initializing with Key-Value Pairs: You can also create a dictionary with initial key-value pairs enclosed in curly braces:
 
-python
-Copy code
+```python
 my_dict = {'name': 'John', 'age': 30, 'city': 'New York'}
+```
 Accessing Values: You can access the values in a dictionary using square brackets [] and the key:
 
-python
-Copy code
+```python
+
 name = my_dict['name']
+```
 If the key doesn't exist in the dictionary, it will raise a KeyError. To avoid this, you can use the get() method:
 
 ```python
