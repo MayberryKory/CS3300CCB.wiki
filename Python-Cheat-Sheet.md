@@ -182,16 +182,16 @@ import re
 
 To use regex, you need to create a pattern that describes the text you want to match. Regular expression patterns are typically written as strings and can include a variety of special characters and metacharacters that have special meanings.
 
-. (dot): Matches any character except a newline.
-*: Matches zero or more occurrences of the preceding character or group.
-+: Matches one or more occurrences of the preceding character or group.
-?: Matches zero or one occurrence of the preceding character or group.
-[]: Defines a character class, allowing you to specify a set of characters to match.
-|: Acts as a logical OR operator.
-(): Groups characters or subpatterns together.
-^: Matches the start of a string.
-$: Matches the end of a string.
-\: Escapes a metacharacter to match it literally.
+* . (dot): Matches any character except a newline.
+* *: Matches zero or more occurrences of the preceding character or group.
+* +: Matches one or more occurrences of the preceding character or group.
+* ?: Matches zero or one occurrence of the preceding character or group.
+* []: Defines a character class, allowing you to specify a set of characters to match.
+* |: Acts as a logical OR operator.
+* (): Groups characters or subpatterns together.
+* ^: Matches the start of a string.
+* $: Matches the end of a string.
+* \: Escapes a metacharacter to match it literally.
 
 ### Using Regular Expressions
 
