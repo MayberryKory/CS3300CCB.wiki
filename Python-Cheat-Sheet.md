@@ -27,7 +27,7 @@ Example of a simple class definition:
         self.breed = breed
 
     def bark(self):
-        return f"{self.name} says Woof!"```
+        return f"{self.name} says Woof!" ```
 In the above example, we defined a Dog class with attributes name and breed, as well as a method bark.
 
 Objects:
