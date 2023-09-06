@@ -21,13 +21,14 @@ It defines the attributes (data) and methods (functions) that the objects of the
 Classes are defined using the class keyword followed by the class name, and they are typically named using CamelCase conventions.
 Example of a simple class definition:
 
-```class Dog:
-    def __init__(self, name, breed):
-        self.name = name
-        self.breed = breed
+````class Dog:`
+    `def __init__(self, name, breed):`
+        `self.name = name`
+        `self.breed = breed`
 
-    def bark(self):
-        return f"{self.name} says Woof!" ```
+    `def bark(self):`
+        `return f"{self.name} says Woof!" ````
+
 In the above example, we defined a Dog class with attributes name and breed, as well as a method bark.
 
 Objects:
@@ -37,12 +38,13 @@ You can create multiple objects from the same class, each with its own set of at
 Example of creating objects from the Dog class:
 
 
-```dog1 = Dog("Buddy", "Golden Retriever")
-dog2 = Dog("Max", "German Shepherd")
+````dog1 = Dog("Buddy", "Golden Retriever")`
+`dog2 = Dog("Max", "German Shepherd")`
 
-print(dog1.name)  # Output: Buddy
-print(dog2.breed)  # Output: German Shepherd
-print(dog1.bark())  # Output: Buddy says Woof!```
+`print(dog1.name)  # Output: Buddy`
+`print(dog2.breed)  # Output: German Shepherd`
+`print(dog1.bark())  # Output: Buddy says Woof!````
+
 In this example, dog1 and dog2 are two different objects of the Dog class.
 
 Constructor (__init__):
