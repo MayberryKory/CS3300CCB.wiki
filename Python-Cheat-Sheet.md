@@ -166,3 +166,8 @@ if 'name' in my_dict:
 
 Dictionaries are widely used for tasks like storing configuration settings, counting occurrences of elements in a list, and building data structures like JSON objects due to their flexibility and efficiency in retrieving values by key.
 
+For more see here: https://www.geeksforgeeks.org/python-dictionary/
+
+## RegEx in Python
+
+
