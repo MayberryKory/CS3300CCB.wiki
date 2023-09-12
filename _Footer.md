@@ -1,2 +1,1 @@
-Check out our articles 
---------------------->
+### [Wiki Home](https://github.com/MayberryKory/CS3300CCB/wiki/)
