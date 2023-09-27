@@ -16,3 +16,4 @@ class Model2(models.Model):
     model1 = models.OneToOneField(Model1, on_delete=models.CASCADE)
     # Other fields for Model2
 ```
+## One-to-Many
