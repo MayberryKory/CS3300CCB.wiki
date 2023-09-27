@@ -7,7 +7,8 @@ A relational database is a structured collection of data organized in a way that
 This relationship is rare in practice. It references that one entry in table A is related to one entry in table B. An example of this might be an instance where a users login information is separate from account details. Each login can only be associated with one account, another example would be the relationship in the picture below, where one student in the student table has one address in the address table. 
 ![Screenshot 2023-09-27 at 3 42 58 PM](https://github.com/MayberryKory/CS3300CCB/assets/102997911/3219f0ac-9307-4aa9-b7d0-8efbf3647f0b)
 In Django, there is a field type syntax to declaring something in a model class as one-to-one. 
-`class Model2(models.Model):
+```python
+class Model2(models.Model):
     model1 = models.OneToOneField(Model1, on_delete=models.CASCADE)
     # Other fields for Model2
-    pass`
+```
