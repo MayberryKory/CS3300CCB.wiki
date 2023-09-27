@@ -9,6 +9,9 @@ This relationship is rare in practice. It references that one entry in table A i
 
 In Django, there is a field type syntax to declaring something in a model class as one-to-one. 
 ```python
+class Model1(models.Model):
+    # Fields for Model1
+
 class Model2(models.Model):
     model1 = models.OneToOneField(Model1, on_delete=models.CASCADE)
     # Other fields for Model2
