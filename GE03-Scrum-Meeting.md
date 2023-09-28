@@ -16,7 +16,7 @@ Clyde’s Gastropub
 | ------------- | ------------- | ------------ | ------------ | ------------ |
 | Bob Kroleski | Worked on GE and contributed to lab document | Complete GE03 before weekend           | Will be out of town over the weekend              |  15% Done            |
 | Travis Ditmanson | Watched videos, read documentations and experimented in Django and Python  | Finish word document for submission  | Lack of knowledge on databases is challenging  |   69% done |
-| Moses Tulepkaliev  |   |   |    |   |
+| Moses Tulepkaliev  | Most of GE03, wrote tech docs, and researched a ton of Django   | Finish up GE03, do techlead docs, finish document for active record  | Social life, finding extra resources   | 80% done  |
 | Ashley Judson | Worked on first 1/3rd of GE contributed to lab, learned about models attributes and ID's  | Knockout the rest of GE03   | In depth understanding of GE03 instructions  |   30% done    |
 | Kory Mayberry | Started GE and worked on my assigned technical document  |     Finish GE03, assist with technical documents, and run scrum meeting         |    Time is my biggest blocker          |      33% Done        |
 
