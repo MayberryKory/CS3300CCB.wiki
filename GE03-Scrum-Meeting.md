@@ -12,10 +12,12 @@ Clyde’s Gastropub
 * Moses - Tech lead
 
 
-| First Header  | Second Header | Third Header | Fourth Header
-| ------------- | ------------- | ------------ | ------------ |
-| Content Cell  | Content Cell  |              |              |
-| Content Cell  | Content Cell  |              |              |
+| Name | What Have you Done?  | What Are You Going to Do? | What Are your Blockers? | Sprint Goal Estimate
+| ------------- | ------------- | ------------ | ------------ | ------------ |
+| Bob Kroleski |  |              |              |              |
+| Travis Ditmanson |  |              |              |              |
+| Moses Tulepkaliev  |   |              |              |              |
+| Ashley Judson |   |              |              |              |
 
 # Scrum Documentation:
 ## Section 1: Why and How of technical documentation
