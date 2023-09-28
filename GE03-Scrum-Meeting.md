@@ -1,7 +1,7 @@
 # Weekly Scrum AGENDA: 
 15 minute Standup
 ## Date & time: 
-September 28, 2023 & 12:15 pm - 12:25 pm
+September 28, 2023 & 12:15 pm - 12:30 pm
 ## Location: 
 Clyde’s Gastropub
 ## Attendees: 
