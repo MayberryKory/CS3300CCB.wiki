@@ -18,6 +18,7 @@ Clyde’s Gastropub
 | Travis Ditmanson |  |              |              |              |
 | Moses Tulepkaliev  |   |              |              |              |
 | Ashley Judson |   |              |              |              |
+| Kory Mayberry | Started GE and worked on my assigned technical document  |     Finish GE03, assist with technical documents, and run scrum meeting         |    Time is my biggest blocker          |      33% Done        |
 
 # Scrum Documentation:
 ## Section 1: Why and How of technical documentation
