@@ -7,8 +7,8 @@ Clyde’s Gastropub
 ## Attendees: 
 * Ashley - Team member
 * Bob - Team member
-* Kory - Scrum
-* Travis - Tech lead
+* Kory - Scrum coach
+* Travis - Team member
 * Moses - Tech lead
 
 
